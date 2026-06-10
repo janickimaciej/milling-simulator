@@ -12,7 +12,7 @@ Window::Window()
 	glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 2);
 	glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
 	glfwWindowHint(GLFW_SAMPLES, 4);
-	static const std::string windowTitle = "3c-milling-simulator";
+	static const std::string windowTitle = "milling-simulator";
 	m_windowPtr = glfwCreateWindow(m_initialSize.x, m_initialSize.y, windowTitle.c_str(), nullptr,
 		nullptr);
 	glfwSetWindowUserPointer(m_windowPtr, this);

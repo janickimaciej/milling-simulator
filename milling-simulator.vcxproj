@@ -22,7 +22,7 @@
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{a7d2146e-3b21-4185-bc2b-817fc638a565}</ProjectGuid>
-    <RootNamespace>My3cmillingsimulator</RootNamespace>
+    <RootNamespace>milling-simulator</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />

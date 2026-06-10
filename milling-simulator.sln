@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.10.35201.131
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "3c-milling-simulator", "3c-milling-simulator.vcxproj", "{A7D2146E-3B21-4185-BC2B-817FC638A565}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "milling-simulator", "milling-simulator.vcxproj", "{A7D2146E-3B21-4185-BC2B-817FC638A565}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
